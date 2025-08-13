@@ -1,0 +1,8 @@
+Total unique claims processed: 300
+Approved: 32
+Escalated: 264
+Rejected: 4
+Number of suspicious claims detected: (see console; recompute from CSV if needed)
+Total amount paid (Approved): 11477279
+Average processing attempts per claim: 3.81
+Total wall-clock time (ms): 219904
